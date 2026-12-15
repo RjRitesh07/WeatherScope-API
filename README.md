@@ -49,7 +49,7 @@ It demonstrates two-step REST API chaining:
 
 ```text
 WeatherScope-API/
-├── API.ipynb           # Jupyter Notebook with geocoding and live weather lookup functions
+├── WeatherScope-API.ipynb           # Jupyter Notebook with geocoding and live weather lookup functions
 ├── requirements.txt    # Python environment dependencies
 ├── LICENSE             # MIT License
 └── README.md           # Project documentation
